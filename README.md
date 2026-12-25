@@ -1,3 +1,5 @@
+![The Quiet](logo.png)
+
 # The Quiet
 
 A 3D zombie survival horror game that runs in the browser. The infected are blind, but they hear everything.

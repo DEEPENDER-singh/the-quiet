@@ -2,6 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><title>The Quiet</title>
 <meta name="claude:search" content="The Quiet, a browser 3D zombie survival horror game. The player wakes in a chamber in an abandoned Indian government hospital, finds a torch, axe and pistol with a random skin, fights blind infected that hunt by sound with axe combos, dodges and lock-on, and runs through a yard to an ambulance. In chapter two the player drives the ambulance through a foggy Indian town, shakes off infected that cling to it, crashes, and runs to an old cinema. Later chapters are an old cinema with a boss called Thornmother, a rainy jungle with a tall blind boss called the Longman, and a ruined safe zone. Nine weapons, crafting and random weapon skins. A backpack holds weapons, medicine, batteries and notes. Dark third-person stealth action with keyboard, mouse and touch controls.">
 <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<link rel="icon" type="image/png" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Khand:wght@400;500;700&display=swap">
 <style>
 :root{color-scheme:dark;--ink:#ece5d3;--dim:#b3ab98;--red:#d2232f;--bg:#090b0c}
@@ -22,7 +23,7 @@ button:focus-visible{outline:3px solid #fff;outline-offset:3px}button.go{backgro
 #menu{background:linear-gradient(90deg,#070909f2 0 34%,#07090966 62%,#07090900);display:flex}
 #menu section{padding:clamp(20px,calc(var(--vh)*5),56px) clamp(20px,calc(var(--vw)*5),72px);width:min(560px,100%);margin:auto 0}
 h1{font-size:clamp(52px,calc(var(--vh)*11),104px);line-height:.86;margin:0 0 10px;font-weight:700}
-#menu p{margin:0 0 18px;color:var(--dim);max-width:40ch}
+h1 img{display:block;width:min(100%,460px);height:auto}body.short h1 img{width:min(100%,calc(var(--vh)*62))}#menu p{margin:0 0 18px;color:var(--dim);max-width:40ch}
 .row{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px}
 #chs button{min-height:44px;padding:8px 14px;font-size:17px}.seg button[aria-pressed=true]{background:var(--ink);color:#111}
 .keys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px 18px;font-size:16px;color:var(--dim);margin:16px 0 0}.keys b{color:var(--ink);display:inline-block;min-width:78px}
@@ -60,7 +61,7 @@ body.touch #st{bottom:auto;top:96px;width:150px}body.touch #wp{bottom:auto;top:1
 #bs{display:grid;align-content:start;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 #bs button{position:relative;aspect-ratio:1;padding:0;background:#1e2527;min-height:0;font-size:15px;font-weight:500}#bs button[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:-3px}#bs canvas{width:78%;height:78%;display:block;margin:0 auto 14px}#bs span{position:absolute;left:0;right:0;bottom:5px}#bs i{position:absolute;right:7px;top:5px;font-style:normal;font-weight:700;font-size:18px}#bs .no{opacity:.32}#bs .on{background:#3a1a1d}
 #bd{background:#1a2022;padding:16px;display:flex;flex-direction:column;gap:8px}#bd h3{font-size:28px;line-height:1;margin:0}#bd p{margin:0 0 auto;font-size:18px;color:var(--dim)}#bd button{width:100%}#bd button:disabled{background:#2a3133;color:var(--dim);cursor:default}
-body.narrow #bw{grid-template-columns:minmax(0,1fr)}body.short .card>div{padding:12px 16px}body.short #bs{gap:5px}body.short #bs button{aspect-ratio:1.25}body.short #bs canvas{width:auto;height:66%}body.short .card h2{font-size:30px}body.short .card p{font-size:17px;margin-bottom:10px}body.short h1{font-size:46px}body.short #menu p{margin-bottom:10px}body.short .row{margin-bottom:9px}
+body.narrow #bw{grid-template-columns:minmax(0,1fr)}body.short .card>div{padding:12px 16px}body.short #bs{gap:5px}body.short #bs button{aspect-ratio:1.25}body.short #bs canvas{width:auto;height:66%}body.short .card h2{font-size:30px}body.short .card p{font-size:17px;margin-bottom:10px}body.short h1{margin-bottom:8px}body.short #menu p{margin-bottom:10px}body.short .row{margin-bottom:9px}
 body.narrow #res{grid-template-columns:repeat(2,minmax(0,1fr))}
 body.touch #obj{left:18px;top:8px;font-size:16px;line-height:1.2;max-width:calc(var(--vw)*30)}body.touch #obj small{font-size:14px}
 body.touch #st{left:18px;top:76px;width:130px;font-size:13px;line-height:1.15}body.touch #st .b{height:7px;margin:1px 0 4px}
@@ -84,7 +85,7 @@ body.touch .card{align-content:center}.tc,body.touch .kb{display:none}body.touch
 <div id="rtb" hidden></div>
 <div id="black"></div><div id="ld" hidden>Loading the road</div>
 <div id="menu" class="full"><section>
-  <h1>The Quiet</h1><p>They are blind, but they hear everything. Get out of the hospital, then run.</p>
+  <h1><img src="logo.png" alt="The Quiet" width="1000" height="448"></h1><p>They are blind, but they hear everything. Get out of the hospital, then run.</p>
   <div class="row seg" id="diff"><button data-d="easy" aria-pressed="true">Easy</button><button data-d="hard" aria-pressed="false">Hard</button></div>
   <div class="row"><button class="go" id="start" disabled>Loading</button></div>
   <p style="margin:0 0 6px">Or start from a chapter</p><div class="row" id="chs"><button data-c="1" disabled>1. Hospital</button><button data-c="2" disabled>2. Road</button><button data-c="3" disabled>3. Cinema</button><button data-c="4" disabled>4. Jungle</button><button data-c="5" disabled>5. Safe zone</button></div>
